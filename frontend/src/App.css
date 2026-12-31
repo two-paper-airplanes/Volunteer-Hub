@@ -1,0 +1,154 @@
+ .app {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-form {
+  width: min(100% - 32px, 360px);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.login-form h1 {
+  margin-bottom: 16px;
+}
+
+.login-form input {
+  padding: 10px 12px;
+  margin: 8px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font: inherit;
+}
+
+.login-form button {
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+  font: inherit;
+}
+
+.login-form p {
+  font-size: 16px;
+}
+
+/* Organisation directory */
+.app {
+  min-height: 100svh;
+  width: min(1100px, 90%);
+  margin: 0 auto;
+  padding: 48px 0;
+}
+
+.directory-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.account-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.account-actions button {
+  padding: 10px 14px;
+  border: 1px solid #7c3aed;
+  border-radius: 6px;
+  background: white;
+  color: #7c3aed;
+  cursor: pointer;
+  font: inherit;
+}
+
+@media (max-width: 800px) {
+  .directory-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .account-actions {
+    flex-direction: column;
+  }
+}
+
+.organisation-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.organisation-card {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 4px 12px rgb(15 23 42 / 8%);
+}
+
+.organisation-card h2 {
+  margin: 0 0 12px;
+}
+
+.organisation-card p {
+  line-height: 1.5;
+}
+
+.cause-area {
+  color: #7c3aed;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.location {
+  margin-top: auto;
+  color: #64748b;
+}
+
+.details-button,
+.apply-link {
+  margin-top: 16px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  font: inherit;
+  text-align: center;
+  text-decoration: none;
+}
+
+.details-button {
+  border: none;
+  background: #7c3aed;
+  color: white;
+  cursor: pointer;
+}
+
+.apply-link {
+  border: 1px solid #7c3aed;
+  color: #7c3aed;
+}
+
+.details-button:hover {
+  background: #6d28d9;
+}
+
+.apply-link:hover {
+  background: #f3e8ff;
+}
+
+@media (max-width: 800px) {
+  .organisation-list {
+    grid-template-columns: 1fr;
+  }
+}
