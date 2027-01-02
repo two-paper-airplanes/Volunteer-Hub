@@ -50,14 +50,18 @@ function OrganisationDirectoryPage({
 	return (
 		<main>
 			<header className="directory-header">
-				<h1>Volunteer Opportunities</h1>
+				<h1>Volunteer Hub</h1>
 				{!isLoggedIn && (
 					<nav className="account-actions" aria-label="Account actions">
 						<button type="button" onClick={onLogin}>Log in</button>
 						<button type="button" onClick={onSignUp}>Not a member? Sign up!</button>
 					</nav>
 				)}
+				{isLoggedIn && (
+					<i className="fi fi-rr-circle-user user-icon" aria-label="Logged-in user" />
+				)}
 			</header>
+			<h3>Organisations</h3>
 			<div className="organisation-list">
 				{organisations.map((organisation) => (
   					<OrganisationCard
